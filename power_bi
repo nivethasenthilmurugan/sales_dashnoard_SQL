@@ -1,0 +1,4 @@
+Total Sales = SUM(Sales[SalesAmount])
+Total Profit = SUM(Sales[Profit])
+Total Orders = COUNT(Sales[OrderID])
+Average Order Value = AVERAGE(Sales[SalesAmount])
